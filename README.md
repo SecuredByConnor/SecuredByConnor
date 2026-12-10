@@ -3,8 +3,8 @@
 ```console
 connor@securedbyconnor:~$ whoami
 Connor Stevenson-Forrester
-Penetration tester specialising in web applications and APIs,
-currently working towards BSCP.
+Penetration tester specialising in web application, API and external
+infrastructure testing, currently working towards BSCP.
 
 connor@securedbyconnor:~$ cat now.txt
 - Working through PortSwigger's Web Security Academy
