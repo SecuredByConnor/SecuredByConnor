@@ -2,7 +2,7 @@
 
 ```console
 connor@securedbyconnor:~$ whoami
-Connor Stevenson Forrester
+Connor Stevenson-Forrester
 Penetration tester specialising in web applications and APIs,
 currently working towards BSCP.
 
